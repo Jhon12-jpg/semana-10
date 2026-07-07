@@ -1,0 +1,7 @@
+Las metodologías ágiles permiten organizar mejor el trabajo porque ayudan a dividir las tareas en partes pequeñas y manejables. Esto facilita el seguimiento y permite hacer mejoras constantes. Además, el uso de un backlog ayuda a priorizar lo más importante y avanzar de manera ordenada.
+
+La automatización, como con n8n, permite ahorrar tiempo en tareas repetitivas y asegura que la información llegue rápidamente a quienes la necesitan. Esto mejora la eficiencia del proceso.
+
+Por otro lado, herramientas como Telegram facilitan la comunicación entre los miembros de la comunidad, permitiendo enviar alertas, convocatorias y notificaciones en tiempo real.
+
+En conjunto, estas herramientas ayudan a fortalecer la participación ciudadana, mejorar la organización y garantizar un mejor seguimiento de los procesos comunitarios.

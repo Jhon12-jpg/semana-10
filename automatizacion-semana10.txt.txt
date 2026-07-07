@@ -1,0 +1,11 @@
+Evento que activa el flujo:
+Cuando un usuario registra un nuevo reporte en la plataforma.
+
+Acción:
+Enviar automáticamente un mensaje a un grupo de Telegram usando n8n.
+
+Mensaje:
+“Nuevo reporte recibido. Revisar sistema para más detalles.”
+
+Información que NO debe enviarse:
+No se deben enviar nombres completos, documentos de identidad, direcciones, teléfonos, contraseñas ni ningún dato personal o sensible.
